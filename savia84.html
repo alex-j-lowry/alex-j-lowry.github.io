@@ -24,10 +24,12 @@
     <p>
     If you want to build your own Savia 84, the ordering process is easy: Just download the two Gerber files available further down this page and upload them to PCBWay using their <a href="https://www.pcbway.com/QuickOrderOnline.aspx">"Upload Gerber Files"</a> utility. The default settings are suitable for most projects, but you can customize the color of the PCBs if you wish.</i><hr WIDTH="100%">
 
+    <b>Update: I've designed an <a href="savia84l.html">improved version</a> of the Savia 84 with a longer lasting memory backup and an optional rechargeable battery module.</b>
+
 <h4><i><font face="Arial,Helvetica">Introduction</font></i></h4>
 
     <a href="photos/savi4_fs.jpg"><img SRC="photos/savi4_th.jpg" ALT="Savia 84 in operation" height=186 width=320 align=RIGHT></a>
-    This small Z80 computer was designed by Czech electronics engineer Jaroslav Tomáš Hyan in 1984. Designed as a simple microprocessor trainer for teaching Z80 assembly programming to students, it makes for an excellent system to start learning assembly on before moving onto more advanced hardware.
+    This small Z80 computer was designed by Czech electronics engineer Jaroslav Tomáš Hyan in 1984. Designed as a simple microprocessor trainer for teaching Z80 assembly to students, it makes for an excellent system to start learning assembly programming on before moving onto more advanced hardware.
     <p>
     Thanks to a built-in RAM battery backup, it's much more convenient to use compared to most CPU trainers; there's no need to worry about losing the programs you've written when the computer is unplugged!
     <p>
@@ -35,11 +37,11 @@
     <ul>
         <li>2MHz Z80 processor <i>(The internal clock generator can be disabled by a jumper and substituted with an external clock signal)</i></li>
         <li>4KB of ROM <i>(The monitor program occupies less than 1KB, so the free space can be used however you want)</i></li>
-        <li>24KB of battery-backed RAM <i>(Aside from a small section used by the ROM monitor for storing variables, the data written to the RAM will be preserved regardless of resets and power cycles)</i></li>
+        <li>24KB of battery-backed RAM <i>(Aside from a small section used by the ROM monitor for storing variables, data written to RAM will be preserved regardless of resets and power cycles)</i></li>
         <li>Intel 8255 I/O controller</li>
         <li>8-digit, 7-segment LED display</li>
-        <li>8 individual LEDs</li>
-        <li>24-key mechanical keypad<i> (Designed for Cherry MX compatible keyswitches)</i></li>
+        <li>8 individual LEDs <i>(Useful for troubleshooting programs, as you can check variables on the LEDs while a program is running)</i></li>
+        <li>24-key mechanical keypad <i>(Designed for Cherry MX compatible keyswitches)</i></li>
         <li>64-pin expansion connector for external modules</li>
     </ul>
 
@@ -88,7 +90,7 @@
     <p>
     The monitor was designed with user expansion in mind. During selection of an operating mode, the <b>L</b> and <b>S</b> keys will jump to ROM addresses $0305 and $0285 respectively. By default, these addresses are located in a region of blank space which is intended for the user to add their own loading and saving routine. This could be implemented with a cassette interface connected to the expansion port, or perhaps even an SD card reader.
     <p>
-    The monitor has several built-in subroutines that are useful for user-written programs, mainly for handling the display and keypad. There's an excellent guide on Malecky.cz that explains the monitor in much greater detail <a href="http://www.malecky.cz/stone1/savia.htm">here.</a> I've also put together an English translation of the guide <a href="">here.</a>
+    The monitor has several built-in subroutines that are useful for user-written programs, mainly for handling the display and keypad. There's an excellent guide on Malecky.cz that explains the monitor in much greater detail <a href="https://web.archive.org/web/20230906195719/http://www.malecky.cz/stone1/savia.htm">here.</a> I've also put together an English translation of the guide <a href="download/savia84/malecky-savia-en.html">here.</a>
 
 <h4><i><font face="Arial,Helvetica">Changelog</font></i></h4>
 
@@ -191,7 +193,7 @@
 
 <p>
 
-Last updated on Dec 27, 2026.
+Last updated on Dec 30, 2026.
 <br>This page was first uploaded on Nov 30, 2025.
 <br><script type="text/javascript" src="https://counter.websiteout.com/js/2/0/0/1"></script> visitors since Dec 26, 2025.
 
